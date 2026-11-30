@@ -1,1 +1,144 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1712">
+  <meta name="description" content="VoiceHisab AI - Smart voice-first accounting assistant">
+  <title>VoiceHisab AI</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+  <div class="app-container">
+
+    <header class="top-header">
+      <div class="brand">
+        <div class="brand-icon">V</div>
+        <div>
+          <h1>VoiceHisab <span>AI</span></h1>
+          <p>Your smart money assistant</p>
+        </div>
+      </div>
+
+      <button class="icon-button" id="profileBtn" aria-label="Profile">
+        👤
+      </button>
+    </header>
+
+    <main>
+
+      <section class="balance-card">
+        <p>Total Balance</p>
+        <h2 id="totalBalance">₹0.00</h2>
+
+        <div class="balance-details">
+          <div>
+            <span>Income</span>
+            <strong id="totalIncome">₹0</strong>
+          </div>
+
+          <div>
+            <span>Expenses</span>
+            <strong id="totalExpense">₹0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="voice-section">
+        <p class="section-label">VOICE ASSISTANT</p>
+        <h2>Bolkar hisab karo</h2>
+        <p>Speak naturally to record your transactions.</p>
+
+        <button id="voiceBtn" class="voice-button" aria-label="Start voice entry">
+          <span class="mic-icon">🎙️</span>
+        </button>
+
+        <p id="voiceStatus">Tap the microphone to speak</p>
+
+        <div class="voice-example">
+          "Aaj 500 rupaye ka samaan kharida"
+        </div>
+      </section>
+
+      <section class="quick-actions">
+        <button id="addIncomeBtn" class="action-card">
+          <span>＋</span>
+          <strong>Add Income</strong>
+        </button>
+
+        <button id="addExpenseBtn" class="action-card">
+          <span>－</span>
+          <strong>Add Expense</strong>
+        </button>
+
+        <button id="addDebtBtn" class="action-card">
+          <span>👥</span>
+          <strong>Add Udhaar</strong>
+        </button>
+      </section>
+
+      <section class="transactions-section">
+        <div class="section-heading">
+          <h2>Recent Transactions</h2>
+          <button id="viewAllBtn">View all</button>
+        </div>
+
+        <div id="transactionList">
+          <div class="empty-state">
+            <span>📒</span>
+            <p>No transactions yet</p>
+            <small>Your records will appear here.</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="debt-section">
+        <h2>Udhaar Overview</h2>
+
+        <div class="debt-card">
+          <div>
+            <p>Money to receive</p>
+            <h3 id="moneyToReceive">₹0</h3>
+          </div>
+
+          <div>
+            <p>Money to pay</p>
+            <h3 id="moneyToPay">₹0</h3>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active" id="homeNav">
+        <span>🏠</span>
+        <small>Home</small>
+      </button>
+
+      <button class="nav-item" id="historyNav">
+        <span>📋</span>
+        <small>History</small>
+      </button>
+
+      <button class="nav-item" id="debtNav">
+        <span>👥</span>
+        <small>Udhaar</small>
+      </button>
+
+      <button class="nav-item" id="settingsNav">
+        <span>⚙️</span>
+        <small>Settings</small>
+      </button>
+    </nav>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
